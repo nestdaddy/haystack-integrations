@@ -29,7 +29,7 @@ mcp: true
 
 Use it when your agent has to answer questions about recent events, releases or prices, or when it has to cite its sources.
 
-This integration doesn't ship its own package. It uses `mcp-haystack`'s `MCPToolset` to connect any Haystack agent to the NestDaddy MCP server over Streamable HTTP. The MCP server is a paid service: it starts with a 7-day free trial that requires a card, and needs a paid plan after that. See [pricing](https://nestdaddy.com/pricing).
+This integration doesn't ship its own package. It uses `mcp-haystack`'s `MCPToolset` to connect any Haystack agent to the NestDaddy MCP server over Streamable HTTP. The MCP server is a paid service: new accounts get 1,000 free credits once, with no card, and a paid plan is needed after that. See [pricing](https://nestdaddy.com/pricing).
 
 ### How it differs from other search integrations
 
@@ -47,7 +47,7 @@ pip install mcp-haystack
 
 Tested with `haystack-ai` 3.6.0 and `mcp-haystack` 3.1.0: loading the toolset and calling `web_search`, `news_search` and `read_page`.
 
-Start the trial, create an API key on the [NestDaddy dashboard](https://nestdaddy.com/dashboard) and set it as an environment variable:
+Sign up, create an API key on the [NestDaddy dashboard](https://nestdaddy.com/dashboard) and set it as an environment variable:
 
 ```bash
 export NESTDADDY_API_KEY="your-key"
